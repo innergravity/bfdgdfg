@@ -1,0 +1,5 @@
+{
+  "name": "WordScan",
+  "description": "A high-tech document scanner with advanced OCR capabilities, multi-page PDF generation, and a futuristic interface.",
+  "requestFramePermissions": ["camera"]
+}
